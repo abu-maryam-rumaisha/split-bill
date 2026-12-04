@@ -32,3 +32,8 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Build output and frontend dependencies
+/bin/
+/web/node_modules/
+/web/dist/
